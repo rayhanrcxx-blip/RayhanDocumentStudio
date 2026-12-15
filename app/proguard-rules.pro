@@ -1,0 +1,2 @@
+-keep class com.rayhan.documentstudio.** { *; }
+-dontwarn org.bouncycastle.**
