@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Document Sheet -->
+    <path
+        android:fillColor="#F8FAFC"
+        android:pathData="M30,22 L66,22 L78,34 L78,86 L30,86 Z" />
+    <!-- Folded Corner -->
+    <path
+        android:fillColor="#38BDF8"
+        android:pathData="M66,22 L66,34 L78,34 Z" />
+    <!-- Studio Lens / Aperture Accent -->
+    <path
+        android:fillColor="#0284C7"
+        android:pathData="M54,44 A14,14 0 1,0 54,72 A14,14 0 1,0 54,44 Z" />
+    <path
+        android:fillColor="#F8FAFC"
+        android:pathData="M54,50 A8,8 0 1,0 54,66 A8,8 0 1,0 54,50 Z" />
+</vector>
