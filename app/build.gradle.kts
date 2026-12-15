@@ -7,6 +7,7 @@ plugins {
 android {
     namespace = "com.rayhan.documentstudio"
     compileSdk = 35
+    buildToolsVersion = "35.0.0"
 
     defaultConfig {
         applicationId = "com.rayhan.documentstudio"
