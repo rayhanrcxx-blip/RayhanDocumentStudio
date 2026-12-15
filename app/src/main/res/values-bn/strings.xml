@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">রায়হান ডকুমেন্ট স্টুডিও</string>
+    <string name="developer_brand">নির্মাতা: রায়হান হোসেন</string>
+    <string name="home_camera_scanner">ক্যামেরা স্ক্যানার</string>
+    <string name="home_gallery_import">গ্যালারি থেকে ছবি</string>
+    <string name="home_photo_editor">ফটো এডিটর</string>
+    <string name="home_passport_maker">পাসপোর্ট ফটো মেকার</string>
+    <string name="home_a4_layout">A4 ও পেপার স্টুডিও</string>
+    <string name="home_pdf_tools">PDF টুলস</string>
+    <string name="home_recent_projects">সাম্প্রতিক প্রজেক্ট</string>
+    <string name="home_settings">সেটিংস</string>
+    <string name="action_save">সংরক্ষণ</string>
+    <string name="action_export">এক্সপোর্ট</string>
+    <string name="action_undo">পূর্বাবস্থা</string>
+    <string name="action_redo">পুনরায়</string>
+    <string name="action_restore_original">মূল ছবি ফেরান</string>
+    <string name="privacy_offline_notice">সম্পূর্ণ অফলাইন প্রসেসিং • কোনো ছবি আপলোড করা হয় না</string>
+</resources>
